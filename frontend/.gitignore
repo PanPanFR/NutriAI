@@ -1,0 +1,20 @@
+# Firebase
+.firebase/
+
+# Firebase config
+.firebaserc
+firebase.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Build outputs
+dist/
+build/

@@ -1,0 +1,19 @@
+{
+  "name": "nutri-ai",
+  "version": "1.0.0",
+  "description": "NutriHealth - Nutrition and Food Recommendations with AI",
+  "author": "PanPanFR",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start:frontend": "cd frontend && live-server",
+    "start:backend": "cd backend && npm start",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
